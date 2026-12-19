@@ -82,8 +82,6 @@ for col in categorical_variables:
 for col in numeric_variables:
   input_data[col] = input_data[col].astype(float)
 
-input_data[target_col] = input_data[target_col].astype(int)
-
 
 if st.button("Predict Likelihood"):
   prediction = model.predict(input_data)[0]
