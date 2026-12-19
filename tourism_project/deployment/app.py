@@ -87,7 +87,7 @@ input_data = pd.DataFrame([{
     "NumberOfTrips": NumberOfTrips,
     "MonthlyIncome": MonthlyIncome
 }])
-    
+
 
 # convert categorical variables to object type
 for col in categorical_variables:
