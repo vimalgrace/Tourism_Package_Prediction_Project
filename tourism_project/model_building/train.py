@@ -32,10 +32,10 @@ for col in numeric_variables:
   Xtrain[col] = Xtrain[col].astype(float)
   Xtest[col] = Xtest[col].astype(float)
 
-ytrain[target_col] = ytrain[target_col].astype(int)
-ytest[target_col] = ytest[target_col].astype(int)
+# ytrain[target_col] = ytrain[target_col].astype(int)
+# ytest[target_col] = ytest[target_col].astype(int)
 
-class_weight = ytrain.value_counts[0]/ytrain.value_counts()[1]
+class_weight = ytrain.value_counts()[0]/ytrain.value_counts()[1]
 print(f"class weight = {class_weight}")
 
 preprocessor = make_column_transformer(
